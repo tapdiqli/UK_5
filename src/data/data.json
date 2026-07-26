@@ -1,0 +1,161 @@
+{
+  "site": {
+    "name": "Best Casino Choices UK",
+    "domain": "bestcasinochoicesuk.com",
+    "url": "https://bestcasinochoicesuk.com",
+    "tagline": "Independent comparisons of UK-licensed online casinos",
+    "description": "Best Casino Choices UK compares UK Gambling Commission licensed online casinos. Honest reviews, transparent ratings and responsible gambling guidance for players aged 18+.",
+    "email": "hello@bestcasinochoicesuk.com",
+    "lastUpdated": "2026-07-26"
+  },
+  "brands": [
+    {
+      "id": 1,
+      "slug": "lottogo",
+      "name": "LottoGo",
+      "monogram": "LG",
+      "logo": "/logos/lottogo.png",
+      "logoFrom": "#0B5CAB",
+      "logoTo": "#1E88E5",
+      "tagline": "Popular UK casino with a strong welcome package",
+      "rating": 4.8,
+      "welcomeOffer": "100% up to £200 + 120 Free Spins",
+      "offerTerms": "18+. New Players Only. GambleAware.org Minimum Deposit £20, 10x Wagering in 7 days, Max Bet £5, Max Win applies. Spin value £0.1 each. 60 spins added immediately, 60 24h later. Full T&Cs apply. Take time to think.",
+      "wagering": "10x",
+      "minDeposit": "£20",
+      "highlight": "Most Popular",
+      "rtp": "96.0%",
+      "gamesCount": "1,500+",
+      "established": 2018,
+      "isNew": false,
+      "license": "UK Gambling Commission",
+      "features": [
+        "Welcome spins package",
+        "Live casino",
+        "UK licensed"
+      ],
+      "pros": [
+        "Strong welcome offer",
+        "Clear offer wording",
+        "UKGC licensed"
+      ],
+      "cons": [
+        "Max win caps may apply",
+        "Selected games for free spins"
+      ],
+      "description": "LottoGo is a UK-licensed online casino known for its welcome package of a matched bonus plus free spins, with significant terms shown clearly for new players.",
+      "url": "https://www.lottogo.com/"
+    },
+    {
+      "id": 2,
+      "slug": "midnite",
+      "name": "Midnite",
+      "monogram": "MN",
+      "logo": "/logos/midnite.png",
+      "logoFrom": "#111111",
+      "logoTo": "#333333",
+      "tagline": "Player favourite with free spins for new customers",
+      "rating": 4.7,
+      "welcomeOffer": "Bet £20 Get 150 Free Spins",
+      "offerTerms": "18+ New customers only. Wager £20 or more on Midnite Casino within 14 days of sign-up. Get 150 Free Spins to use on selected games, valued at 10p and valid for 7 days. T&Cs apply. BeGambleAware.org",
+      "wagering": "See T&Cs",
+      "minDeposit": "£20",
+      "highlight": "Player Favourite",
+      "rtp": "96.0%",
+      "gamesCount": "1,200+",
+      "established": 2019,
+      "isNew": false,
+      "license": "UK Gambling Commission",
+      "features": [
+        "Free spins welcome",
+        "Casino & sports",
+        "UK licensed"
+      ],
+      "pros": [
+        "Straightforward free-spin offer",
+        "Selected games clearly stated",
+        "UKGC licensed"
+      ],
+      "cons": [
+        "Offer must be claimed within set window",
+        "Spins on selected games only"
+      ],
+      "description": "Midnite is a UK-licensed brand popular with players looking for a free-spin welcome offer tied to a simple spend requirement on casino games.",
+      "url": "https://www.midnite.com/"
+    },
+    {
+      "id": 3,
+      "slug": "mr-q",
+      "name": "MrQ",
+      "monogram": "MQ",
+      "logo": "/logos/mr-q.svg",
+      "logoFrom": "#6B2D8B",
+      "logoTo": "#9B59B6",
+      "tagline": "Hot pick with no-wagering free spins",
+      "rating": 4.6,
+      "welcomeOffer": "Play £10 Get 200 Free Spins — No Wagering",
+      "offerTerms": "New customers only. Up to 300 spins over 3 day period from first deposit & spend of £10. Max 100 spins each day on Fishin' BIGGER Pots of Gold at 10p per spin for 3 consecutive days. Deposit & spend £10 each day for 100 spins. Spins credited upon spend of £10 each day. 18+. Full T&Cs apply.",
+      "wagering": "0x on spins",
+      "minDeposit": "£10",
+      "highlight": "Hot & Trending",
+      "rtp": "96.0%",
+      "gamesCount": "500+",
+      "established": 2017,
+      "isNew": false,
+      "license": "UK Gambling Commission",
+      "features": [
+        "No-wagering spins",
+        "Daily spin drops",
+        "UK licensed"
+      ],
+      "pros": [
+        "No wagering on free spin winnings",
+        "Low entry spend",
+        "Clear daily spin schedule"
+      ],
+      "cons": [
+        "Spins on a selected title",
+        "Must qualify each day for full award"
+      ],
+      "description": "MrQ is a UK-licensed casino offering a free-spin welcome where winnings from spins carry no wagering, credited across consecutive days after qualifying spend.",
+      "url": "https://mrq.com/"
+    },
+    {
+      "id": 4,
+      "slug": "lottomart",
+      "name": "Lottomart",
+      "monogram": "LM",
+      "logo": "/logos/lottomart.png",
+      "logoFrom": "#E30613",
+      "logoTo": "#FF4D4D",
+      "tagline": "No-wagering free spins for new players",
+      "rating": 4.5,
+      "welcomeOffer": "Stake £20 Get 150 Free Spins — No Wagering",
+      "offerTerms": "New players only. Opt-in required. Claim (max. 1). Must qualify within 48 hours of issue. Play £20+ cash on eligible slots to qualify. 150 Free Spins (game & spin value stated in main terms). 50 Free Spins issued immediately. Subsequent sets of 50 Free Spins will be issued 24 and 48 hours after initial claim. All awards must be claimed within 24h of issue and used within 7 days of claim. All winnings credited as cash. Limited-time offer. Available to select customers. 18+ BeGambleAware.org. Terms Apply.",
+      "wagering": "0x on spins",
+      "minDeposit": "£20",
+      "highlight": "No Wagering",
+      "rtp": "96.0%",
+      "gamesCount": "1,000+",
+      "established": 2018,
+      "isNew": false,
+      "license": "UK Gambling Commission",
+      "features": [
+        "No-wagering spins",
+        "Staggered spin drops",
+        "UK licensed"
+      ],
+      "pros": [
+        "Spin winnings credited as cash",
+        "Clear claim windows",
+        "UKGC licensed"
+      ],
+      "cons": [
+        "Opt-in required",
+        "Limited-time / select customers"
+      ],
+      "description": "Lottomart is a UK-licensed casino with a no-wagering free-spin welcome for new players, issued in stages after qualifying play on eligible slots.",
+      "url": "https://lottomart.com/"
+    }
+  ]
+}
