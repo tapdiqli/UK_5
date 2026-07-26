@@ -63,7 +63,7 @@ const services = [
     name: "NHS National Problem Gambling Clinic",
     detail: "Specialist NHS treatment for gambling-related harm.",
     contact: "Via GP or self-referral",
-    href: "https://www.cnwl.nhs.uk/services/mental-health-services/addictions-and-substance-misuse/national-problem-gambling-clinic",
+    href: "https://www.cnwl.nhs.uk/services/addictions/national-gambling-clinic",
   },
 ];
 
