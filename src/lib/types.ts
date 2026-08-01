@@ -12,11 +12,6 @@ export interface Brand {
   id: number;
   slug: string;
   name: string;
-  monogram: string;
-  /** Optional path under /public, e.g. /logos/lottogo.png */
-  logo?: string;
-  logoFrom: string;
-  logoTo: string;
   tagline: string;
   rating: number;
   welcomeOffer: string;
