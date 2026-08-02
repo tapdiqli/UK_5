@@ -56,7 +56,7 @@ export default function AboutPage() {
             <ul className="mt-3 list-disc space-y-2 pl-5">
               <li>We only feature operators licensed by the UK Gambling Commission.</li>
               <li>Every casino is tested with real money before it is listed.</li>
-              <li>Wagering requirements and key terms appear next to every offer.</li>
+              <li>An honest editorial verdict appears next to every partner we list.</li>
               <li>Rankings are re-verified monthly; delisted operators are removed promptly.</li>
               <li>
                 Safer gambling guidance is embedded across the site, and we link to

@@ -17,7 +17,8 @@ export function Header() {
     <header className="sticky top-0 z-50">
       {/* Compliance strip — always visible */}
       <div className="bg-royal-deep px-4 py-1.5 text-center text-[11px] font-semibold tracking-wide text-brand-soft">
-        18+ Only. Please gamble responsibly.{" "}
+        Reserved for adults (18+). Play thoughtfully and in moderation — always keep a healthy
+        distance from the game.{" "}
         <a
           href="https://www.gambleaware.org"
           target="_blank"
@@ -25,8 +26,7 @@ export function Header() {
           className="text-white underline underline-offset-2 hover:text-brand-soft"
         >
           BeGambleAware.org
-        </a>{" "}
-        · T&Cs apply to all offers.
+        </a>
       </div>
 
       <div className="border-b border-brand/20 bg-white/95 backdrop-blur">

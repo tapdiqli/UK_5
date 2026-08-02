@@ -216,10 +216,10 @@ export function Footer() {
           </p>
           <p>
             All casinos featured on this website hold a licence from the UK Gambling
-            Commission. Offers listed are for new UK customers aged 18+ unless stated
-            otherwise, and wagering requirements apply. Information is provided for
-            general guidance and is checked regularly, but always confirm current
-            terms on the operator&apos;s website before playing.
+            Commission. All content is intended for UK adults aged 18 and over.
+            Information is provided for general guidance and is checked regularly,
+            but always confirm current terms on the operator&apos;s website before
+            playing.
           </p>
           <p>
             © {new Date().getFullYear()} {site.domain}. All rights reserved. 18+ ·{" "}

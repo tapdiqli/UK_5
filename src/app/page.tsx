@@ -21,7 +21,7 @@ const trustPoints = [
   },
   {
     title: "Transparent terms",
-    text: "Wagering requirements and significant terms are shown next to every single offer.",
+    text: "Key terms and honest editorial verdicts are shown next to every partner we feature.",
   },
   {
     title: "Safer gambling first",
@@ -40,7 +40,7 @@ const faqs = [
   },
   {
     q: "What does a wagering requirement mean?",
-    a: "A wagering requirement is the number of times you must play through a bonus before bonus funds convert to cash. For example, a £100 bonus with 35x wagering requires £3,500 of play. We display this figure next to every offer.",
+    a: "A wagering requirement is the number of times you must play through a bonus before bonus funds convert to cash. Always check this figure in the operator's own terms before you play.",
   },
   {
     q: "How can I gamble more safely?",
@@ -56,7 +56,7 @@ const faqs = [
   },
   {
     q: "Do free spins and bonuses have terms attached?",
-    a: "Yes. Almost every welcome offer carries wagering requirements, game restrictions and an expiry window. We show the significant terms next to each offer on this site, but you should always read the operator's full terms before claiming anything.",
+    a: "Yes. Almost every promotion carries wagering requirements, game restrictions and an expiry window. Always read the operator's full terms before taking part in anything.",
   },
 ];
 

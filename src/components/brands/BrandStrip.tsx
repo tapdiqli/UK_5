@@ -26,7 +26,7 @@ export function BrandStrip({ count = 4 }: { count?: number }) {
               <div className="min-w-0 flex-1">
                 <p className="text-sm font-bold text-royal">{brand.name}</p>
                 <p className="text-[11px] leading-snug text-gray-600">
-                  {brand.welcomeOffer}
+                  {brand.review}
                 </p>
               </div>
               <CtaButton label="Visit" className="!px-3.5 !py-1.5 !text-[11px]" />
@@ -35,7 +35,7 @@ export function BrandStrip({ count = 4 }: { count?: number }) {
         ))}
       </ul>
       <p className="px-1 pt-2 text-[10px] text-gray-400">
-        18+. New UK customers only. Wagering requirements and full T&Cs apply.
+        18+. T&Cs apply. Please play responsibly.
       </p>
     </div>
   );

@@ -34,10 +34,8 @@ export function TopBrandRow({ brand, rank }: { brand: Brand; rank: number }) {
           </div>
 
           <div className="flex-1 sm:px-4 sm:text-center">
-            <p className="text-sm font-bold text-gray-900">{brand.welcomeOffer}</p>
-            <p className="mt-0.5 hidden text-xs text-gray-500 md:block">
-              {brand.gamesCount} games · Wagering {brand.wagering}
-            </p>
+            <p className="text-sm font-semibold leading-relaxed text-gray-900">{brand.review}</p>
+            <p className="mt-0.5 hidden text-xs text-gray-500 md:block">{brand.tagline}</p>
           </div>
 
           <div className="flex flex-col items-stretch sm:w-44 sm:items-center">
@@ -46,7 +44,7 @@ export function TopBrandRow({ brand, rank }: { brand: Brand; rank: number }) {
         </div>
 
         <p className="mt-3 hidden border-t border-brand/10 pt-2 text-[11px] leading-snug text-gray-400 md:block">
-          {brand.offerTerms}
+          18+. T&amp;Cs apply. Please play responsibly — BeGambleAware.org
         </p>
       </PartnerLink>
     </li>

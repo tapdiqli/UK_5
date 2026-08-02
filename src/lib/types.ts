@@ -12,15 +12,11 @@ export interface Brand {
   id: number;
   slug: string;
   name: string;
+  /** Short editorial verdict shown next to the brand instead of offer copy. */
+  review: string;
   tagline: string;
   rating: number;
-  welcomeOffer: string;
-  offerTerms: string;
-  wagering: string;
-  minDeposit: string;
   highlight: string;
-  rtp: string;
-  gamesCount: string;
   established: number;
   isNew: boolean;
   license: string;
