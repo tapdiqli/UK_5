@@ -12,17 +12,17 @@ const reasons = [
   {
     title: "Corrections & updates",
     text: "Spotted an offer that has changed or a detail that's out of date? Tell us and we'll verify and update it, usually within 48 hours.",
-    email: `corrections@${site.domain}`,
+    email: site.email,
   },
   {
     title: "Review feedback",
     text: "Disagree with a rating or had a different experience at a casino we cover? Your reports feed directly into our monthly re-checks.",
-    email: `reviews@${site.domain}`,
+    email: site.email,
   },
   {
     title: "Partnerships",
     text: "Operators and studios can reach our commercial team here. Note: commercial relationships never influence ratings or rankings.",
-    email: `partners@${site.domain}`,
+    email: site.email,
   },
   {
     title: "Everything else",
