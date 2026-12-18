@@ -1,7 +1,9 @@
 import Image from "next/image";
 import Link from "next/link";
+import { CookieSettingsButton } from "@/components/CookieSettingsButton";
 import { SiteLogo } from "@/components/ui/SiteLogo";
 import { site } from "@/lib/data";
+import { CLICK_ID_TRACKING } from "@/lib/features";
 
 const exploreLinks = [
   { href: "/", label: "Home" },
@@ -134,6 +136,11 @@ export function Footer() {
                 </Link>
               </li>
             ))}
+            {CLICK_ID_TRACKING && (
+              <li>
+                <CookieSettingsButton className="cursor-pointer hover:text-white" />
+              </li>
+            )}
           </ul>
         </div>
 

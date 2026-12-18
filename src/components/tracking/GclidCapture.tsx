@@ -1,12 +1,14 @@
 "use client";
 
 import { useEffect } from "react";
-import { captureClickIds } from "@/lib/tracking";
+import { subscribeToConsent } from "@/lib/consent";
+import { applyConsentToClickIds, captureClickIds } from "@/lib/tracking";
 
-/** Captures gclid / click ids from the landing URL into sessionStorage. */
+/** Captures ad click ids from the landing URL, storing them only with consent. */
 export function GclidCapture() {
   useEffect(() => {
     captureClickIds();
+    return subscribeToConsent(applyConsentToClickIds);
   }, []);
 
   return null;

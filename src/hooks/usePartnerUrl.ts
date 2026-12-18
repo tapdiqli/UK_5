@@ -1,26 +1,17 @@
 "use client";
 
-import { useEffect, useState } from "react";
-import { appendClickId, getPrimaryClickId } from "@/lib/tracking";
+import { useSyncExternalStore } from "react";
+import { subscribeToConsent } from "@/lib/consent";
+import { buildPartnerUrl } from "@/lib/tracking";
 
 /**
- * Tracks an outbound partner URL and keeps any captured gclid (or other
- * click id) appended for the lifetime of the session.
- *
- *   const [linkUrl, setLinkUrl] = useState(partnerUrl);
- *   setLinkUrl(appendClickId(partnerUrl, gclid));
+ * Outbound partner URL, with the captured click id appended while the visitor
+ * consents to it. Updates immediately when consent is given or withdrawn.
  */
 export function usePartnerUrl(partnerUrl: string): string {
-  const [linkUrl, setLinkUrl] = useState(partnerUrl);
-
-  useEffect(() => {
-    const click = getPrimaryClickId();
-    if (!click) {
-      setLinkUrl(partnerUrl);
-      return;
-    }
-    setLinkUrl(appendClickId(partnerUrl, click.value, click.key));
-  }, [partnerUrl]);
-
-  return linkUrl;
+  return useSyncExternalStore(
+    subscribeToConsent,
+    () => buildPartnerUrl(partnerUrl),
+    () => partnerUrl
+  );
 }

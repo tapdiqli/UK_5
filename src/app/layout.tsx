@@ -6,6 +6,7 @@ import { Footer } from "@/components/layout/Footer";
 import { Header } from "@/components/layout/Header";
 import { GclidCapture } from "@/components/tracking/GclidCapture";
 import { site } from "@/lib/data";
+import { CLICK_ID_TRACKING } from "@/lib/features";
 import "./globals.css";
 
 const geistSans = Geist({
@@ -49,7 +50,7 @@ export default function RootLayout({
       <body className="flex min-h-full flex-col">
         <GclidCapture />
         <AgeGate />
-        <CookieConsent />
+        {CLICK_ID_TRACKING && <CookieConsent />}
         <Header />
         <main className="flex-1">{children}</main>
         <Footer />

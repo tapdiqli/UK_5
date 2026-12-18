@@ -1,3 +1,14 @@
+/** Legal entity responsible for personal data (shown in the privacy policy). */
+export interface DataController {
+  legalName: string;
+  /** Full postal address including country. */
+  address: string;
+  /** Company registration number; leave empty if there is none. */
+  registrationNumber: string;
+  /** Monitored inbox for privacy requests. */
+  privacyEmail: string;
+}
+
 export interface SiteInfo {
   name: string;
   domain: string;
@@ -6,6 +17,8 @@ export interface SiteInfo {
   description: string;
   email: string;
   lastUpdated: string;
+  privacyLastUpdated: string;
+  controller: DataController;
 }
 
 export interface Brand {

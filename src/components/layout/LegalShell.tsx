@@ -2,9 +2,11 @@ import { site } from "@/lib/data";
 
 export function LegalShell({
   title,
+  lastUpdated = site.lastUpdated,
   children,
 }: {
   title: string;
+  lastUpdated?: string;
   children: React.ReactNode;
 }) {
   return (
@@ -12,7 +14,7 @@ export function LegalShell({
       <h1 className="font-display text-3xl font-bold text-royal">{title}</h1>
       <p className="mt-2 text-sm text-gray-500">
         Last updated:{" "}
-        {new Date(site.lastUpdated).toLocaleDateString("en-GB", {
+        {new Date(lastUpdated).toLocaleDateString("en-GB", {
           day: "numeric",
           month: "long",
           year: "numeric",

@@ -1,46 +1,41 @@
 "use client";
 
 import Link from "next/link";
-import { useEffect, useState } from "react";
-
-const STORAGE_KEY = "bccuk_cookie_consent";
-
-type Consent = "accepted" | "essential" | null;
+import { useEffect, useState, useSyncExternalStore } from "react";
+import {
+  type Consent,
+  getConsent,
+  onOpenCookieSettings,
+  setConsent,
+  subscribeToConsent,
+} from "@/lib/consent";
 
 export function CookieConsent() {
-  const [consent, setConsent] = useState<Consent>("accepted"); // hide until checked
-  const [ready, setReady] = useState(false);
-  const [showPrefs, setShowPrefs] = useState(false);
-  const [analytics, setAnalytics] = useState(true);
+  // "unknown" during server rendering, so the panel never flashes on load.
+  const consent = useSyncExternalStore<Consent | null | "unknown">(
+    subscribeToConsent,
+    getConsent,
+    () => "unknown"
+  );
+  const [reopened, setReopened] = useState(false);
 
-  useEffect(() => {
-    try {
-      const stored = window.localStorage.getItem(STORAGE_KEY) as Consent | null;
-      setConsent(stored === "accepted" || stored === "essential" ? stored : null);
-    } catch {
-      setConsent(null);
-    }
-    setReady(true);
-  }, []);
+  useEffect(() => onOpenCookieSettings(() => setReopened(true)), []);
 
-  function save(value: "accepted" | "essential") {
-    try {
-      window.localStorage.setItem(STORAGE_KEY, value);
-    } catch {
-      // ignore
-    }
+  if (consent === "unknown" || (consent && !reopened)) return null;
+
+  function choose(value: Consent) {
     setConsent(value);
+    setReopened(false);
   }
 
-  function acceptAll() {
-    save("accepted");
+  function close() {
+    // Closing without a choice counts as a refusal; otherwise keep the choice.
+    if (consent) setReopened(false);
+    else choose("essential");
   }
 
-  function savePreferences() {
-    save(analytics ? "accepted" : "essential");
-  }
-
-  if (!ready || consent) return null;
+  const buttonClass =
+    "rounded-xl bg-royal px-4 py-2.5 text-sm font-bold text-white transition-colors hover:bg-royal-dark";
 
   return (
     <div
@@ -51,15 +46,12 @@ export function CookieConsent() {
     >
       <div className="pointer-events-auto rounded-2xl border border-brand/20 bg-white p-5 shadow-xl shadow-royal/15">
         <div className="flex items-start justify-between gap-3">
-          <h2
-            id="cookie-title"
-            className="font-display text-lg font-bold text-royal"
-          >
-            Cookies Settings
+          <h2 id="cookie-title" className="font-display text-lg font-bold text-royal">
+            Cookie Settings
           </h2>
           <button
             type="button"
-            onClick={() => save("essential")}
+            onClick={close}
             aria-label="Close cookie settings"
             className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full text-royal/60 transition-colors hover:bg-brand-faint hover:text-royal"
           >
@@ -70,62 +62,31 @@ export function CookieConsent() {
         </div>
 
         <p id="cookie-desc" className="mt-2 text-sm leading-relaxed text-gray-600">
-          We use cookies and similar technologies to help personalise content,
-          measure traffic, and provide a better experience. By clicking accept,
-          you agree to this, as outlined in our{" "}
+          If you arrived from an advert, may we store its click ID for this
+          browser session and pass it to a casino when you follow a link to it, so
+          the visit can be attributed? This is optional. We do not use analytics
+          cookies. You can change your choice at any time under Cookie Settings in
+          the footer. See our{" "}
           <Link href="/privacy-policy" className="font-semibold text-brand underline">
             Privacy Policy
           </Link>
           .
         </p>
 
-        {showPrefs && (
-          <div className="mt-4 rounded-xl bg-brand-faint p-3 text-left">
-            <label className="flex cursor-pointer items-start gap-3 text-sm text-gray-700">
-              <input
-                type="checkbox"
-                checked={analytics}
-                onChange={(e) => setAnalytics(e.target.checked)}
-                className="mt-0.5 h-4 w-4 rounded border-brand accent-royal"
-              />
-              <span>
-                <span className="font-semibold text-royal">Analytics cookies</span>
-                <span className="mt-0.5 block text-xs text-gray-500">
-                  Help us understand which pages are useful. Essential cookies
-                  always stay on.
-                </span>
-              </span>
-            </label>
-          </div>
+        {consent && (
+          <p className="mt-3 rounded-xl bg-brand-faint p-3 text-sm text-royal">
+            Your current choice:{" "}
+            <strong>{consent === "accepted" ? "Accepted" : "Rejected"}</strong>
+          </p>
         )}
 
         <div className="mt-4 grid grid-cols-2 gap-2">
-          {showPrefs ? (
-            <button
-              type="button"
-              onClick={savePreferences}
-              className="col-span-2 rounded-xl bg-royal px-4 py-2.5 text-sm font-bold text-white transition-colors hover:bg-royal-dark"
-            >
-              Save preferences
-            </button>
-          ) : (
-            <>
-              <button
-                type="button"
-                onClick={acceptAll}
-                className="rounded-xl bg-royal px-4 py-2.5 text-sm font-bold text-white transition-colors hover:bg-royal-dark"
-              >
-                Accept
-              </button>
-              <button
-                type="button"
-                onClick={() => setShowPrefs(true)}
-                className="rounded-xl bg-brand-faint px-4 py-2.5 text-sm font-bold text-royal transition-colors hover:bg-brand-soft/40"
-              >
-                Preferences
-              </button>
-            </>
-          )}
+          <button type="button" onClick={() => choose("accepted")} className={buttonClass}>
+            Accept
+          </button>
+          <button type="button" onClick={() => choose("essential")} className={buttonClass}>
+            Reject
+          </button>
         </div>
       </div>
     </div>
